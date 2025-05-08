@@ -13,14 +13,24 @@ Adaptado do [original](https://github.com/allefrodrigo/gdd-template) para utiliz
     -   [2.1. Regras Básicas](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#21-regras-b%C3%A1sicas)
     -   [2.2. Controles](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#22-controles)
     -   [2.3. Objetivos e Metas](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#23-objetivos-e-metas)
+    -   [2.4. Sistema de Pontuação](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#24-sistema-de-pontua%C3%A7%C3%A3o)
+    -   [2.5. Mecânicas de Interação](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#25-mec%C3%A2nicas-de-intera%C3%A7%C3%A3o)
+    -   [2.6. Sistemas de Progressão e Recompensa](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#26-sistemas-de-progress%C3%A3o-e-recompensa)
+    -   [2.7. Inteligência Artificial (IA)](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#27-intelig%C3%AAncia-artificial-ia)
+    -   [2.8. Dinâmicas de Jogo](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#28-din%C3%A2micas-de-jogo)
+    -   [2.9. Economia do Jogo](https://github.com/CogitarePath/GDDCogitarePath/wiki/2.-Mec%C3%A2nicas-de-Jogo#29-economia-do-jogo)
 -   [3. Narrativa](https://github.com/CogitarePath/GDDCogitarePath/wiki/3.-Narrativa)</br>
     -   [3.1. História Principal](https://github.com/CogitarePath/GDDCogitarePath/wiki/3.-Narrativa#31-hist%C3%B3ria-principal)
     -   [3.2. Personagens](https://github.com/CogitarePath/GDDCogitarePath/wiki/3.-Narrativa#32-personagens)
     -   [3.3. Cenários](https://github.com/CogitarePath/GDDCogitarePath/wiki/3.-Narrativa#33-cen%C3%A1rios)
     -   [3.4. Missões e Quests](https://github.com/CogitarePath/GDDCogitarePath/wiki/3.-Narrativa#34-miss%C3%B5es-e-quests)
+    -   [3.5. Roteiros e Diálogos](https://github.com/CogitarePath/GDDCogitarePath/wiki/3.-Narrativa#35-roteiro-e-di%C3%A1logos)
 -   [4. Design de Níveis](https://github.com/CogitarePath/GDDCogitarePath/wiki/4.-Design-de-N%C3%ADveis)</br>    
     -   [4.1. Estrutura dos Níveis](https://github.com/CogitarePath/GDDCogitarePath/wiki/4.-Design-de-N%C3%ADveis#41-estrutura-dos-n%C3%ADveis)
     -   [4.2. Mapas e Layouts](https://github.com/CogitarePath/GDDCogitarePath/wiki/4.-Design-de-N%C3%ADveis#42-mapas-e-layouts)
+    -   [4.3. Desafios e Puzzles](https://github.com/CogitarePath/GDDCogitarePath/wiki/4.-Design-de-N%C3%ADveis#43-desafios-e-puzzles)
+    -   [4.4. Fluxo dos Níveis](https://github.com/CogitarePath/GDDCogitarePath/wiki/4.-Design-de-N%C3%ADveis#44-fluxo-dos-n%C3%ADveis)
+    -   [4.5. Balanceamento de Dificuldade](https://github.com/CogitarePath/GDDCogitarePath/wiki/4.-Design-de-N%C3%ADveis#45-balanceamento-de-dificuldade)
 -   [5. Arte e Estilo Visual](https://github.com/CogitarePath/GDDCogitarePath/wiki/5.-Arte-e-Estilo-VIsual)</br>
     -   [5.1. Estilo Artístico](https://github.com/CogitarePath/GDDCogitarePath/wiki/5.-Arte-e-Estilo-VIsual#51-estilo-art%C3%ADstico)
     -   [5.2. Personagens e Animações](https://github.com/CogitarePath/GDDCogitarePath/wiki/5.-Arte-e-Estilo-VIsual#52-personagens-e-anima%C3%A7%C3%B5es)
@@ -28,5 +38,19 @@ Adaptado do [original](https://github.com/allefrodrigo/gdd-template) para utiliz
     -   [5.4. Interface do Usuário (UI)](https://github.com/CogitarePath/GDDCogitarePath/wiki/5.-Arte-e-Estilo-VIsual#54-interface-do-usu%C3%A1rio-ui)
     -   [5.5. Paleta de Cores](https://github.com/CogitarePath/GDDCogitarePath/wiki/5.-Arte-e-Estilo-VIsual#55-paleta-de-cores)
 -   [6. Áudio](https://github.com/CogitarePath/GDDCogitarePath/wiki/6.-%C3%81udio)</br>
-   
-    -   [6.1. Efeitos Sonoros](https://github.com/CogitarePath/GDDCogitarePath/wiki/6.-%C3%81udio#61-efeitos-sonoros)
+    -   [6.1. Trilha Sonora](https://github.com/CogitarePath/GDDCogitarePath/wiki/6.-%C3%81udio#61-trilha-sonora)
+    -   [6.2. Efeitos Sonoros](https://github.com/CogitarePath/GDDCogitarePath/wiki/6.-%C3%81udio#61-efeitos-sonoros)
+    -   [6.3. Dublagem](https://github.com/CogitarePath/GDDCogitarePath/wiki/6.-%C3%81udio#63-dublagem)
+    -   [6.4. Ambiente Sonoro](https://github.com/CogitarePath/GDDCogitarePath/wiki/6.-%C3%81udio#64-ambiente-sonoro)
+-   [7. Progresso e Salvamento](https://github.com/CogitarePath/GDDCogitarePath/wiki/7.-Progresso-e-Salvamento)</br>
+    -   [7.1. Sistema de Progressão](https://github.com/CogitarePath/GDDCogitarePath/wiki/7.-Progresso-e-Salvamento#71-sistema-de-progress%C3%A3o)
+    -   [7.1. Sistema de Salvamento](https://github.com/CogitarePath/GDDCogitarePath/wiki/7.-Progresso-e-Salvamento#72-sistema-de-salvamento)
+-   [8. Monetização](https://github.com/CogitarePath/GDDCogitarePath/wiki/8.-Monetiza%C3%A7%C3%A3o)</br>
+    -   [8.1. Modelo de Negócios](https://github.com/CogitarePath/GDDCogitarePath/wiki/8.-Monetiza%C3%A7%C3%A3o#81-modelo-de-neg%C3%B3cios)
+    -   [8.2. Itens Pagos](https://github.com/CogitarePath/GDDCogitarePath/wiki/8.-Monetiza%C3%A7%C3%A3o#82-itens-pagos)
+-   [9. Testes e Qualidade](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade)</br>
+    -   [9.1. Testes de Jogo](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade#91-testes-de-jogo)
+    -   [9.2. Feedback dos Jogadores](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade#92-feedback-dos-jogadores)
+-   [10. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Conclus%C3%A3o)</br>
+    -   [10.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Conclus%C3%A3o#101-sum%C3%A1rio)
+    -   [10.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
