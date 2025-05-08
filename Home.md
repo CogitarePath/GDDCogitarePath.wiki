@@ -1,6 +1,6 @@
 # Wiki do GDD da empresa Cogitare Path
-
-### Sumário<br>
+Adaptado do [original](https://github.com/allefrodrigo/gdd-template) para utilização do Wiki
+# Sumário<br>
 Adaptado do [original](https://github.com/allefrodrigo/gdd-template) para utilização do Wiki
 -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)</br>
     -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
