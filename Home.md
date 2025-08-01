@@ -1,5 +1,17 @@
 # Wiki do GDD da empresa Cogitare Path
 Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por [AlineFBrito](https://github.com/alinefbrito/gdd-template) para utilização no Wiki
+
+# Introdução
+  Esse repositório e wiki do Github, contém o GDD do jogo Projeto A.G.I.R.O., atualmente em desenvolvimento pela Cogire Path, uma empresa fictícia criada por nós para o Trabalho de Conclusão de Curso (TCC). A documentação apresenta etapas do desenvolvimento e descrições delas, além de suas conclusões quando o projeto for finalizado. 
+ O grupo é composto pelos alunos do 3°MTEC em Desenvolvimento de Jogos Digitais, para o TCC do ano de 2025:
+
+- Alex Campos de Oliveira (Líder)
+- Christian Varandas (Vice-Líder)
+- Daniel Carvalho da Silva
+- Gabriel Gaudi Pozzi Rosalvo
+- Guilherme Henrique Lemes
+- Maria Eduarda da Silva Souza
+
 # Sumário<br>
 
 -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)</br>
