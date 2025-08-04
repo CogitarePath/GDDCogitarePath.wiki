@@ -63,6 +63,6 @@ Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por
 -   [9. Testes e Qualidade](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade)</br>
     -   [9.1. Testes de Jogo](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade#91-testes-de-jogo)
     -   [9.2. Feedback dos Jogadores](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade#92-feedback-dos-jogadores)
--   [10. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Conclus%C3%A3o)</br>
-    -   [10.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Conclus%C3%A3o#101-sum%C3%A1rio)
-    -   [10.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
+-   [11. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o)</br>
+    -   [11.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#101-sum%C3%A1rio)
+    -   [11.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
