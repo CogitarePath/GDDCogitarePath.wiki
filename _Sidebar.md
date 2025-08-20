@@ -65,6 +65,6 @@
       - [10.9.1 Mascote](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#mascote)<br>
       - [10.9.2 Logo](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#logo)<br>
 
--   [11. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o)</br>
-    -   [11.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#101-sum%C3%A1rio)
-    -   [11.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
+-   [12. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o)</br>
+    -   [12.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#101-sum%C3%A1rio)
+    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
