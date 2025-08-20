@@ -73,6 +73,6 @@
     -   [11.5. Diagrama UML](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#115-diagrama-uml)
 
 
--   [12. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o)</br>
-    -   [12.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#101-sum%C3%A1rio)
-    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
+-   [12. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o)</br>
+    -   [12.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#121-sum%C3%A1rio)
+    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
