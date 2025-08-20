@@ -14,6 +14,7 @@ Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por
 
 # Sumário<br>
 
+-   [Home](https://github.com/CogitarePath/GDDCogitarePath/wiki)<br>
 -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)</br>
     -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
     -   [1.1. Título do Jogo](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
@@ -78,6 +79,12 @@ Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por
     - [10.9. Mascote e Logo](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#107-mascote-e-logo)<br>
       - [10.9.1 Mascote](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#mascote)<br>
       - [10.9.2 Logo](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#logo)<br>
--   [11. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o)</br>
-    -   [11.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#101-sum%C3%A1rio)
-    -   [11.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
+-   [11. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile)</br>
+    -   [11.1. Resumo da Aplicação](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#111-resumo-da-aplica%C3%A7%C3%A3o)
+    -   [11.2. Protótipo](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#112-prot%C3%B3tipo)
+    -   [11.3. Imagens das Telas](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#113-imagens-das-telas)
+    -   [11.4. Codificação](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#114-codifica%C3%A7%C3%A3o)
+    -   [11.5. Diagrama UML](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#115-diagrama-uml)
+-   [12. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o)</br>
+    -   [12.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#101-sum%C3%A1rio)
+    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Conclus%C3%A3o#102-pr%C3%B3ximos-passos)
