@@ -65,7 +65,7 @@
       - [10.9.1 Mascote](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#mascote)<br>
       - [10.9.2 Logo](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#logo)<br>
 
--   [11. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile)</br>
+-   [11. Aplicação Mobile](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile)</br>
     -   [11.1. Resumo da Aplicação](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#111-resumo-da-aplica%C3%A7%C3%A3o)
     -   [11.2. Protótipo](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#112-prot%C3%B3tipo)
     -   [11.3. Imagens das Telas](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#113-imagens-das-telas)
