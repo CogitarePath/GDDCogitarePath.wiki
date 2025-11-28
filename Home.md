@@ -107,6 +107,6 @@ Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por
     -   [12.12. SoundManager](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1212-soundmanager)
      -   [12.12.1. ColliderAudio](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#12121-collideraudio)
 
--   [13. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o)</br>
-    -   [13.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#121-sum%C3%A1rio)
-    -   [13.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
+-   [13. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Conclus%C3%A3o#132-pr%C3%B3ximos-passos)</br>
+    -   [13.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Conclus%C3%A3o#131-sum%C3%A1rio)
+    -   [13.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Conclus%C3%A3o#132-pr%C3%B3ximos-passos)
