@@ -86,16 +86,25 @@ Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por
     -   [11.4. Codificação](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#114-codifica%C3%A7%C3%A3o)
     -   [11.5. Diagrama UML](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#115-diagrama-uml)
 -   [12. Codificação](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#121-codifica%C3%A7%C3%A3o)</br>
-    -   [12.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#121-sum%C3%A1rio)
-    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
-    -   [12.3. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
-    -   [12.4. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
-    -   [12.5. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
-    -   [12.6. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
-    -   [12.7. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
-    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
-    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
-    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
+    -   [12.1. Codificação](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#121-sum%C3%A1rio)
+    -   [12.2. PlayerMove]()
+    -   [12.3. SanityBar]()
+    -   [12.4. Interactions ]()
+    -   [12.5. FlashLight]()
+     -   [12.5.1. StunLight]()
+
+    -   [12.6. TimeCycle]()
+     -   [12.6.1. TimerDificulter]()
+
+
+    -   [12.7. PatrolEnemy]()
+     -   [12.6.1. TimerDificulter]()
+     -   [12.6.1. TimerDificulter]()
+    -   [12.8. UICleaner]()
+    -   [12.9. Generator]()
+    -   [12.10. DialogueCollision]()
+    -   [12.11. DialogueSystem]()
+    -   [12.12. SoundManager]()
 
 -   [13. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o)</br>
     -   [13.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#121-sum%C3%A1rio)
