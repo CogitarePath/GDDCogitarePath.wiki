@@ -1,3 +1,4 @@
+
 -   [Home](https://github.com/CogitarePath/GDDCogitarePath/wiki)<br>
 -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)</br>
     -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
@@ -48,7 +49,6 @@
 -   [9. Testes e Qualidade](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade)</br>
     -   [9.1. Testes de Jogo](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade#91-testes-de-jogo)
     -   [9.2. Feedback dos Jogadores](https://github.com/CogitarePath/GDDCogitarePath/wiki/9.-Testes-e-Qualidade#92-feedback-dos-jogadores)
-
 -   [10. Protótipos do Jogo](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#101-projeto-agiro)<br>
     - [10.1. Projeto A.GI.R.O.](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo/_edit#101-projeto-agiro)<br>
     - [10.2. Mapa Inteiro](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#mapa-inteiro)<br>
@@ -64,15 +64,34 @@
     - [10.9. Mascote e Logo](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#107-mascote-e-logo)<br>
       - [10.9.1 Mascote](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#mascote)<br>
       - [10.9.2 Logo](https://github.com/CogitarePath/GDDCogitarePath/wiki/10.-Prot%C3%B3tipos-do-Jogo#logo)<br>
-
 -   [11. Aplicação Mobile](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile)</br>
-    -   [11.1. Resumo da Aplicação](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#111-resumo-da-aplica%C3%A7%C3%A3o)
-    -   [11.2. Protótipo](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#112-prot%C3%B3tipo)
-    -   [11.3. Imagens das Telas](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#113-imagens-das-telas)
-    -   [11.4. Codificação](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#114-codifica%C3%A7%C3%A3o)
-    -   [11.5. Diagrama UML](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#115-diagrama-uml)
+    -   [11.1. Resumo da Aplicação](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#111-resumo-da-aplica%C3%A7%C3%A3o)</br>
+    -   [11.2. Protótipo](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#112-prot%C3%B3tipo)</br>
+    -   [11.3. Imagens das Telas](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#113-imagens-das-telas)</br>
+    -   [11.4. Codificação](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#114-codifica%C3%A7%C3%A3o)</br>
+    -   [11.5. Diagrama UML](https://github.com/CogitarePath/GDDCogitarePath/wiki/11.-Aplica%C3%A7%C3%A3o-Mobile#115-diagrama-uml)</br>
+-   [12. Codificação](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#121-codifica%C3%A7%C3%A3o)</br>
+    -   [12.1. Codificação](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#121-sum%C3%A1rio)</br>
+    -   [12.2. PlayerMove](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#122-playermove)</br>
+    -   [12.3. SanityBar](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#123-sanitybar)</br>
+    -   [12.4. Interactions ](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#124-interactions----gaudi-bota-os-nomes-do-codigo-bonitin-e-os-que-usam-a-classe-principal-como-base-ce-bota-como-subtopico)</br>
+    -   [12.5. FlashLight](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#125-flashlight)</br>
+     -   [12.5.1. StunLight](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1251-stunlight)</br>
+    -   [12.6. TimeCycle](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#126-timecycle)</br>
+     -   [12.6.1. TimerDificulter](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1261-timerdificulter)</br>
+    -   [12.7. PatrolEnemy](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#127-patrolenemy)</br>
+     -   [12.7.1. ShadowEnemy](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1271-shadowenemy)</br>
+     -   [12.7.2. CatEnemy](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1272-catenemy)</br>
+     -   [12.7.3. LodoEffect](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1273-lodoeffect)</br>
+    -   [12.8. UICleaner](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#128-uicleaner)</br>
+    -   [12.9. Generator](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#129-generator)</br>
+     -   [12.9.1. TimerDificulter](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1291-generator)</br>
+     -   [12.9.2. TimerDificulter](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1292-generator)</br>
+    -   [12.10. DialogueCollision](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1210-dialoguecollision)</br>
+    -   [12.11. DialogueSystem](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1211-dialoguesystem)</br>
+    -   [12.12. SoundManager](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1212-soundmanager)</br>
+     -   [12.12.1. ColliderAudio](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#12121-collideraudio)</br>
 
-
--   [12. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o)</br>
-    -   [12.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#121-sum%C3%A1rio)
-    -   [12.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#122-pr%C3%B3ximos-passos)
+-   [13. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Conclus%C3%A3o#132-pr%C3%B3ximos-passos)</br>
+    -   [13.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Conclus%C3%A3o#131-sum%C3%A1rio)</br>
+    -   [13.2. Próximos Passos](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Conclus%C3%A3o#132-pr%C3%B3ximos-passos)</br>
