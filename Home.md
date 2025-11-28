@@ -92,19 +92,20 @@ Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por
     -   [12.4. Interactions ]()
     -   [12.5. FlashLight]()
      -   [12.5.1. StunLight]()
-
     -   [12.6. TimeCycle]()
      -   [12.6.1. TimerDificulter]()
-
-
     -   [12.7. PatrolEnemy]()
-     -   [12.6.1. TimerDificulter]()
-     -   [12.6.1. TimerDificulter]()
+     -   [12.7.1. TimerDificulter]()
+     -   [12.7.2. TimerDificulter]()
+     -   [12.7.3. TimerDificulter]()
     -   [12.8. UICleaner]()
     -   [12.9. Generator]()
+     -   [12.9.1. TimerDificulter]()
+     -   [12.9.2. TimerDificulter]()
     -   [12.10. DialogueCollision]()
     -   [12.11. DialogueSystem]()
-    -   [12.12. SoundManager]()
+    -   [12.12. SoundManager](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#1212-soundmanager)
+     -   [12.12.1. ColliderAudio](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Codifica%C3%A7%C3%A3o#12121-collideraudio)
 
 -   [13. Conclusão](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o)</br>
     -   [13.1. Sumário](https://github.com/CogitarePath/GDDCogitarePath/wiki/12.-Conclus%C3%A3o#121-sum%C3%A1rio)
