@@ -125,4 +125,4 @@ Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por
       -   [13.13.6. InteractableSave](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#13136-interactablesave)</br>
    - [13.14. OpenExit](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1314-openexit)</br>
    - [13.15. ShowPages](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1315-showpages)</br>
-   - [13.16. PagesView](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1316-pages-view)</br>
+   - [13.16. PagesView](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1316-pagesview)</br>
