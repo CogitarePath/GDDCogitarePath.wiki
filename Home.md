@@ -94,18 +94,18 @@ Usando um [template](https://github.com/allefrodrigo/gdd-template), adaptado por
     -   [13.3. SanityBar](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#133-sanitybar)</br>
     -   [13.4. Interactions](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#134-interactions)</br>
     -   [13.5. FlashLight](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#135-flashlight)</br>
-     -   [13.5.1. StunLight](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1351-stunlight)</br>
+     -    [13.5.1. StunLight](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1351-stunlight)</br>
     -   [13.6. TimeCycle](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#136-timecycle)</br>
-     -   [13.6.1. TimerDificulter](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1361-timerdificulter)</br>
+     -    [13.6.1. TimerDificulter](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1361-timerdificulter)</br>
     -   [13.7. PatrolEnemy](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#137-patrolenemy)</br>
-     -   [13.7.1. ShadowEnemy](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1371-shadowenemy)</br>
-     -   [13.7.2. CatEnemy](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1372-catenemy)</br>
-     -   [13.7.3. LodoEffect](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1373-lodoeffect)</br>
+     -    [13.7.1. ShadowEnemy](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1371-shadowenemy)</br>
+     -    [13.7.2. CatEnemy](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1372-catenemy)</br>
+     -    [13.7.3. LodoEffect](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1373-lodoeffect)</br>
     -   [13.8. UICleaner](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#138-uicleaner)</br>
     -   [13.9. Generator](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#139-generator)</br>
-     -   [13.9.1. Generator](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1391-generator)</br>
-     -   [13.9.2. Generator](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1392-generator)</br>
+     -    [13.9.1. Generator](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1391-generator)</br>
+     -    [13.9.2. Generator](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1392-generator)</br>
     -   [13.10. DialogueCollision](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1310-dialoguecollision)</br>
     -   [13.11. DialogueSystem](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1311-dialoguesystem)</br>
     -   [13.12. SoundManager](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1312-soundmanager)</br>
-     -   [13.12.1. ColliderAudio](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#13121-collideraudio)</br>
+     -    [13.12.1. ColliderAudio](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#13121-collideraudio)</br>
