@@ -1,3 +1,4 @@
+
 -   [Home](https://github.com/CogitarePath/GDDCogitarePath/wiki)<br>
 -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais)</br>
     -   [1. Informações Gerais](https://github.com/CogitarePath/GDDCogitarePath/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
@@ -108,3 +109,6 @@
       -   [13.13.4. Inventory](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#13134-inventory)</br>
       -   [13.13.5. Interactable](Path/GDDCogitarePath/wiki/13.-Codificação#13135-interactable)</br>
       -   [13.13.6. InteractableSave](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#13136-interactablesave)</br>
+   - [13.14. OpenExit](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1314-openexit)</br>
+   - [13.15. ShowPages](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1315-showpages)</br>
+   - [13.16. PagesView](https://github.com/CogitarePath/GDDCogitarePath/wiki/13.-Codifica%C3%A7%C3%A3o#1316-pagesview)</br>
